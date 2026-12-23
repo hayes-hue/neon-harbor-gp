@@ -173,7 +173,7 @@ function hud(){
   text('coins '+coinsGot+' · drift x'+driftCount,640,42,19,'#fff','center');
   if(slip>0)text('SLIPSTREAM!',640,150,30,'#37c8ff','center');
   if(msgT>0)text(msg,640,210,44,'#ffd166','center');
-  text('Arrows drive · SHIFT drift · SPACE item · pit lane restores tires',640,706,16,'rgba(255,255,255,.85)','center');
+  text('WASD / Arrows drive · SHIFT drift · SPACE item · pit lane restores tires',640,706,16,'rgba(255,255,255,.85)','center');
 }
 function meter(x,y,w,h,v,c,label){text(label,x,y-3,11,'#cfe3ff');ctx.fillStyle='rgba(255,255,255,.18)';ctx.fillRect(x+62,y-11,w-62,h);ctx.fillStyle=c;ctx.fillRect(x+62,y-11,(w-62)*Math.max(0,Math.min(1,v)),h);}
 function fmt(t){const m=Math.floor(t/60),s=t%60;return m+':'+(s<10?'0':'')+s.toFixed(1);}
